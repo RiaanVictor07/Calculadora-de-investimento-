@@ -27,7 +27,7 @@ Calculadora interativa para simulação de investimentos com juros compostos. Pe
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/seuusuario/calculadora-investimentos.git
+https://github.com/RiaanVictor07/Calculadora-de-investimento-.git
 ```
 
 ```bash
